@@ -4,7 +4,7 @@ Advanced IS / Cloud Computing starter project. The aim is to practise the GitHub
 
 ## Problem
 
-Students often walk to the library or the faculty building and find every study room already taken, with no easy way to know what is free before they go. Equipment such as projectors, cables and lab kits is borrowed informally, so nobody knows who has an item or when it will come back. Planning a group study session becomes a guessing game, and a lot of time is wasted.
+Between lectures, a student who needs a quiet room usually walks from floor to floor checking doors, because there is no single place that shows which study rooms are free and when. Equipment such as projectors, cables and lab kits is borrowed informally, so nobody knows who has an item or when it will come back, and the same item is often promised to two groups at once. Arranging a group study session can cost half an hour of walking, waiting and asking around, and the room may still be taken by the time everyone arrives.
 
 ## Idea
 

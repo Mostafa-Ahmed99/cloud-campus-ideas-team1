@@ -10,11 +10,11 @@ Students often walk to the library or the faculty building and find every study 
 
 We propose a simple online booking service for campus rooms and equipment:
 
-- Browse what is available: rooms and equipment with their free time slots.
-- Request a slot for a chosen day, time and group size.
-- Get a confirmation once the request is approved.
-- See all of your own requests and their status in one place.
-- Cancel a request so the slot goes back to other students.
+- Browse what is free: rooms and equipment with their open slots for the day, all in one list.
+- Request a slot: room or item, day, start and end time, and the number of people coming.
+- Get a clear answer: a confirmation when the request is approved, and a clear no when it is not, so no request is left hanging.
+- Follow your requests: one page showing what is confirmed, what is still waiting and what has passed.
+- Cancel a booking so the slot is released and the next student can take it.
 
 ## Who will use it
 
@@ -24,6 +24,6 @@ We propose a simple online booking service for campus rooms and equipment:
 
 ## Benefits
 
-- Less time wasted: students can check availability before walking to a building.
-- Equipment is tracked, so items are returned and can be used by more students.
-- The facilities desk has one record of bookings instead of scattered lists and messages.
+- Less time wasted: students check what is free before walking to the building, instead of trying doors floor by floor.
+- No double bookings: once a room or an item of equipment is approved for a slot, it is marked as taken, so two groups are never promised the same thing.
+- One shared record: the facilities desk and the teaching assistants see the same bookings and the same list of who has which item, so equipment comes back and requests stop getting lost in messages.
